@@ -1,11 +1,17 @@
 **ABBY WALLACE**
 
 _EXPERIENCE_
+
 JANUARY 2020 – MAY 2020
+
 AQUARIST INTERN, PITTSBURGH ZOO & PPG AQUARIUM
+
 Provided daily care such as diet preparation and handfeeding; conducted research on macaroni and gentoo breeding behaviors; educational tours and lectures to the public
+
 JANUARY 2020 – MAY 2020
+
 PENGUINS RADIO NETWORK INTERN, PITTSBURGH PENGUINS
+
 Live radio broadcast coverage during home and away games; interviewed players and coaching staff; experience in sound production; social media management (Facebook and Twitter)
 FEBRUARY 2019 – AUGUST 2019
 BUSINESS & SOCIAL MEDIA INTERN, SURVIVOR’S BEST FRIEND
