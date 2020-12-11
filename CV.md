@@ -4,31 +4,31 @@ _**EXPERIENCE**_
 
 JANUARY 2020 – MAY 2020
 
-AQUARIST INTERN, PITTSBURGH ZOO & PPG AQUARIUM
+_AQUARIST INTERN, PITTSBURGH ZOO & PPG AQUARIUM_
 
 Provided daily care such as diet preparation and handfeeding; conducted research on macaroni and gentoo breeding behaviors; educational tours and lectures to the public
 
 JANUARY 2020 – MAY 2020
 
-PENGUINS RADIO NETWORK INTERN, PITTSBURGH PENGUINS
+_PENGUINS RADIO NETWORK INTERN, PITTSBURGH PENGUINS_
 
 Live radio broadcast coverage during home and away games; interviewed players and coaching staff; experience in sound production; social media management (Facebook and Twitter)
 
 FEBRUARY 2019 – AUGUST 2019
 
-BUSINESS & SOCIAL MEDIA INTERN, SURVIVOR’S BEST FRIEND
+_BUSINESS & SOCIAL MEDIA INTERN, SURVIVOR’S BEST FRIEND_
 
 Social media management (Facebook, Twitter, and Instagram) of a non-profit; physical and digital advertising; research and business development
 
 MAY 2018 – AUGUST 2018
 
-ANIMAL COLLECTIONS INTERN, THE NATIONAL AVIARY
+_ANIMAL COLLECTIONS INTERN, THE NATIONAL AVIARY_
 
 Provided daily care such as diet preparation and habitat maintenance; conducted research on American flamingo behaviors with enrichment objects; educational tours and lectures to the public
 
 MAY 2018 – AUGUST 2018
 
-PARKING LOT ATTENDANT, LIVENATION
+_PARKING LOT ATTENDANT, LIVENATION_
 
 Control traffic flow; direct guests to and from the gate to their vehicles; monitor pedestrian traffic
 
