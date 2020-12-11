@@ -1,6 +1,6 @@
-**ABBY WALLACE**
+**_ABBY WALLACE_**
 
-_EXPERIENCE_
+_**EXPERIENCE**_
 
 JANUARY 2020 – MAY 2020
 
@@ -32,7 +32,7 @@ PARKING LOT ATTENDANT, LIVENATION
 
 Control traffic flow; direct guests to and from the gate to their vehicles; monitor pedestrian traffic
 
-_EDUCATION_
+_**EDUCATION**_
 
 AUGUST 2017 – MAY 2021
 
@@ -48,7 +48,7 @@ Cumulative GPA: 3.34
 
 Honor: Dean’s List
 
-_SKILLS_
+_**SKILLS**_
 
 * Swahili (intermediate)
 
